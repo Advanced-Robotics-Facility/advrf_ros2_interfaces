@@ -57,9 +57,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/TrjQueueCmd.msg"
   "msg/TrjStatus.msg"
 
-  # Actions
-  "action/GoToJointPositions.action"
-
   # Services
   "srv/ReplCmd.srv"
   "srv/ReplInfo.srv"
