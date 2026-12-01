@@ -7,11 +7,11 @@ find_package(rosidl_default_generators REQUIRED)
 find_package(action_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
-find_package(rcl_interfaces REQUIRED)
+find_package(builtin_interfaces REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   # Messages (State - RX)
-  "msg/Motor.msg"
+  "msg/MotorRxPdo.msg"
   "msg/Imu.msg"
   "msg/PowerBoard.msg"
   "msg/ForceTorque.msg"
@@ -19,11 +19,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Valve.msg"
   "msg/Gripper.msg"
 
-  "msg/JointControlEvent.msg"
-
   # Messages (Command - TX)
   "msg/MotorTxPdo.msg"
-  "msg/MotorTxPdoVector.msg"
   "msg/GripperTxPdo.msg"
   "msg/GripperTxPdoVector.msg"
   "msg/ValveTxPdo.msg"
@@ -46,8 +43,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/MotorsPdoCmd.msg"
   "msg/PdoAuxCmd.msg"
   "msg/ReplCmdContent.msg"
+  "msg/ReplCmdContentVector.msg"
+  "msg/RequestHeader.msg"
   "msg/PeriodPar.msg"
-  "msg/SlaveObj.msg"
+  "msg/SlaveObjd.msg"
   "msg/SlaveRegistryWrite.msg"
   "msg/SlaveSdoCmd.msg"
   "msg/SlaveSdoInfo.msg"
@@ -64,9 +63,9 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   # Services
   "srv/ReplCmd.srv"
   "srv/ReplInfo.srv"
-  "srv/MotorPowerRequest.srv"
+  "srv/Trigger.srv"
 
-  DEPENDENCIES std_msgs geometry_msgs action_msgs
+  DEPENDENCIES std_msgs geometry_msgs action_msgs builtin_interfaces
 )
 
 ament_export_dependencies(rosidl_default_runtime)

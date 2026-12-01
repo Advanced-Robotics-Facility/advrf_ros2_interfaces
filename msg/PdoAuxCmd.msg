@@ -1,1 +1,1 @@
-advrf_ros2_interfaces/AuxCmd[] aux_cmds
+AuxCmd[] aux_cmds

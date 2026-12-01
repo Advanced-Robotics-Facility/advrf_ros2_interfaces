@@ -1,1 +1,1 @@
-advrf_ros2_interfaces/GripperTxPdo[] data
+GripperTxPdo[] data

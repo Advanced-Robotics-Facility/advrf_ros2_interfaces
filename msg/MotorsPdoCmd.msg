@@ -1,1 +1,1 @@
-advrf_ros2_interfaces/MotorPdoCmd[] motors_pdo
+MotorPdoCmd[] motors_pdo

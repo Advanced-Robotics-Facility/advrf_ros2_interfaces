@@ -1,0 +1,5 @@
+uint8 data
+string data_str
+---
+bool success
+string message
